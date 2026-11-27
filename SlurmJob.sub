@@ -147,4 +147,4 @@ lmp -h |  head || echo "lmp cannot run"
 # Launch the Python script responsible for interpreting the SLURM array
 # task ID, assigning structure tags, and distributing individual angular
 # simulations across the eight CPUs allocated above.
-python MultiDenseovito.py
+python ClusterParallelFile.py
